@@ -6,7 +6,7 @@ Welcome to my GitHub! I am a second-year BCA student at Creative Techno College 
 
 ### 🚀 About Me
 - 🔭 **Currently working on:** A college project (and open to new ideas!)
-- ✅ **Recently built:** Smart AI Chatbot *(add your repo link here)*
+- ✅ **Recently built:** Smart AI Chatbot *((https://github.com/asutoshsahu-dev/cpp-chatbot))*
 - 🌱 **Currently learning:** AI/ML, Python, and Data Structures
 - 🤝 **Open to:** Collaborating on projects, open-source, or tech support
 - ⚡ **Fun fact:** I spend half my time writing code, and the other half talking to AI to fix it! 🤖
