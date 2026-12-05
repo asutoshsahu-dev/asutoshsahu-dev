@@ -1,6 +1,6 @@
 # Hi, I'm Asutosh Sahu 👋
 
-**Passionate BCA Student & Developer | Angul, Odisha, India 🇮🇳**
+**Passionate BCA Student & Developer | Anugola, Odisha, India 🇮🇳**
 
 Welcome to my GitHub! I am a second-year BCA student at Creative Techno College with a deep passion for programming, building projects, and exploring the frontiers of artificial intelligence.
 
