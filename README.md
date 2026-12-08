@@ -2,40 +2,39 @@
 
 # Hi, I'm Asutosh Sahu 👋
 
-### **BCA Student (3rd Sem) & Gen-Z Vibe Coder**
+### **BCA Student (3rd Sem) • AI-Assisted App & Software Builder**
 **📍 Angul, Odisha, India 🇮🇳**
 
-*Learning software development by building practical college projects and everyday tools using AI-assisted workflows (**vibe coding**), backed by automated tests and GitHub Actions CI.*
+*Building practical college projects and everyday tools with **AI-assisted workflows**—combining fast modern prototyping with automated unit tests and GitHub Actions CI.*
 
 ![Location](https://img.shields.io/badge/Angul%2C%20Odisha-India-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white)
 [![Email](https://img.shields.io/badge/Email-asutoshsahuofficial%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asutoshsahuofficial@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-asutoshsahu--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asutoshsahu-dev)
-[![Instagram](https://img.shields.io/badge/Instagram-%40asutosh.sahu__-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/asutosh.sahu_)
 
 </div>
 
 ---
 
-### 🌱 About Me
+### ⚡ About & Build Style
 
-- 🎓 **Currently Studying:** **BCA (3rd Semester)** at Creative Techno College, Angul, Odisha.
-- ⚡ **How I Build:** I enjoy **vibe coding** (AI-assisted rapid building) to turn college and day-to-day ideas into working apps, while learning how to test, debug, and verify them with CI.
-- 📚 **Currently Learning:** Core programming fundamentals, Data Structures, C++, Python, and Flutter app development.
-- 🤝 **Open To:** Learning from fellow developers, collaborating on student projects, and exploring practical AI/app ideas.
+- 🎓 **Education:** **BCA (3rd Semester)** at Creative Techno College, Angul, Odisha.
+- 🤖 **Modern Workflow:** Leverage **AI-assisted development** to iterate fast from concept to working software, then lock in quality with automated tests and CI pipelines.
+- 📚 **Core Focus:** Strengthening Data Structures, C++, Python, Flutter mobile development, and clean modular code organization.
+- 🤝 **Open To:** Collaborating on practical software projects, learning from engineering teams, and building useful day-to-day tools.
 
 ---
 
-### 🛠️ Projects I've Built
+### 🚀 Projects
 
 | Project | Stack | Overview | CI Status |
 | :--- | :--- | :--- | :--- |
-| **[Drishti Smart Navigation](https://github.com/asutoshsahu-dev/drishti-smart-navigation)** | `Flutter` • `Dart` • `ESP32` • `Firebase` | College assistive smart-cane project connecting an ESP32 sensor setup with a Flutter Android caregiver app, GPS tracking, SOS alerts, and Firebase (`256` Flutter + `13` Node.js tests) | [![CI](https://github.com/asutoshsahu-dev/drishti-smart-navigation/actions/workflows/ci.yml/badge.svg)](https://github.com/asutoshsahu-dev/drishti-smart-navigation/actions/workflows/ci.yml) |
+| **[Drishti Smart Navigation](https://github.com/asutoshsahu-dev/drishti-smart-navigation)** | `Flutter` • `Dart` • `ESP32` • `Firebase` | Assistive smart-cane project connecting an ESP32 sensor module with a Flutter Android caregiver app, GPS tracking, SOS alerts, and Firebase (`256` Flutter + `13` Node.js tests) | [![CI](https://github.com/asutoshsahu-dev/drishti-smart-navigation/actions/workflows/ci.yml/badge.svg)](https://github.com/asutoshsahu-dev/drishti-smart-navigation/actions/workflows/ci.yml) |
 | **[AI Chatbot Assistant](https://github.com/asutoshsahu-dev/cpp-chatbot)** | `C++17` • `CMake` • `libcurl` • `HTML/CSS/JS` | Local web chatbot with a C++ backend (`cpp-httplib`), offline FAQ matching (`knowledge.json`), Groq API fallback, file upload reading, and `6` CTest unit test suites | [![CI](https://github.com/asutoshsahu-dev/cpp-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/asutoshsahu-dev/cpp-chatbot/actions/workflows/ci.yml) |
 | **[Simple Drawing App](https://github.com/asutoshsahu-dev/drawingapp-py)** | `Python` • `Tkinter` • `Pillow` | Lightweight desktop drawing app with freehand pencil, eraser, basic shapes, undo/redo, PNG/JPEG/BMP export, and `18` unit & GUI tests | [![CI](https://github.com/asutoshsahu-dev/drawingapp-py/actions/workflows/ci.yml/badge.svg)](https://github.com/asutoshsahu-dev/drawingapp-py/actions/workflows/ci.yml) |
 
 ---
 
-### 💻 Languages & Tools I Use
+### 💻 Languages & Tools
 
 <div align="center">
 
