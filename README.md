@@ -11,6 +11,12 @@
 [![Email](https://img.shields.io/badge/Email-asutoshsahuofficial%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asutoshsahuofficial@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-asutoshsahu--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asutoshsahu-dev)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg" />
+  <img alt="ASCII GitHub profile card for asutoshsahu-dev" src="./dark_mode.svg" />
+</picture>
+
 </div>
 
 ---
