@@ -7,7 +7,7 @@
 
 *Building practical college projects and everyday tools with **AI-assisted workflows**—combining fast modern prototyping with automated unit tests and GitHub Actions CI.*
 
-![Location](https://img.shields.io/badge/Angul%2C%20Odisha-India-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Location](https://img.shields.io/badge/Anugola%2C%20Odisha-India-0F766E?style=for-the-badge&logo=googlemaps&logoColor=white)
 [![Email](https://img.shields.io/badge/Email-asutoshsahuofficial%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:asutoshsahuofficial@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-asutoshsahu--dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/asutoshsahu-dev)
 
