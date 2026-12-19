@@ -3,7 +3,7 @@
 # Hi, I'm Asutosh Sahu 👋
 
 ### **BCA Student (3rd Sem) • AI-Assisted App & Software Builder**
-**📍 Angul, Odisha, India 🇮🇳**
+**📍 Anugola, Odisha, India 🇮🇳**
 
 *Building practical college projects and everyday tools with **AI-assisted workflows**—combining fast modern prototyping with automated unit tests and GitHub Actions CI.*
 
