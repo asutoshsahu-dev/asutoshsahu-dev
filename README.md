@@ -32,8 +32,9 @@
 
 ### 🚀 Projects
 
-| Project | Stack | Overview | CI Status |
+| Project | Stack | Overview | Status |
 | :--- | :--- | :--- | :--- |
+| **[PlateWise](https://github.com/asutoshsahu-dev/platewise)** ([Live](https://platewisemess.vercel.app)) | `FastAPI` • `React` • `Tailwind CSS` • `PostgreSQL` • `Vercel` | Full-stack Hostel/PG meal opt-out ledger, Day Scholar Canteen QR Pass, mobile QR scanner (`Scan Photo` fallback), demand forecaster, polls, complaints (7-day SLA), and PDF export (`33` pytest tests) | [![Live](https://img.shields.io/badge/Live-platewisemess.vercel.app-059669?style=flat-square&logo=vercel&logoColor=white)](https://platewisemess.vercel.app) |
 | **[Drishti Smart Navigation](https://github.com/asutoshsahu-dev/drishti-smart-navigation)** | `Flutter` • `Dart` • `ESP32` • `Firebase` | Assistive smart-cane project connecting an ESP32 sensor module with a Flutter Android caregiver app, GPS tracking, SOS alerts, and Firebase (`256` Flutter + `13` Node.js tests) | [![CI](https://github.com/asutoshsahu-dev/drishti-smart-navigation/actions/workflows/ci.yml/badge.svg)](https://github.com/asutoshsahu-dev/drishti-smart-navigation/actions/workflows/ci.yml) |
 | **[AI Chatbot Assistant](https://github.com/asutoshsahu-dev/cpp-chatbot)** | `C++17` • `CMake` • `libcurl` • `HTML/CSS/JS` | Local web chatbot with a C++ backend (`cpp-httplib`), offline FAQ matching (`knowledge.json`), Groq API fallback, file upload reading, and `6` CTest unit test suites | [![CI](https://github.com/asutoshsahu-dev/cpp-chatbot/actions/workflows/ci.yml/badge.svg)](https://github.com/asutoshsahu-dev/cpp-chatbot/actions/workflows/ci.yml) |
 | **[Simple Drawing App](https://github.com/asutoshsahu-dev/drawingapp-py)** | `Python` • `Tkinter` • `Pillow` | Lightweight desktop drawing app with freehand pencil, eraser, basic shapes, undo/redo, PNG/JPEG/BMP export, and `18` unit & GUI tests | [![CI](https://github.com/asutoshsahu-dev/drawingapp-py/actions/workflows/ci.yml/badge.svg)](https://github.com/asutoshsahu-dev/drawingapp-py/actions/workflows/ci.yml) |
@@ -53,8 +54,13 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white)
