@@ -23,7 +23,7 @@
 
 ### ⚡ About & Build Style
 
-- 🎓 **Education:** **BCA (3rd Semester)** at Creative Techno College, Anugola, Odisha.
+- 🎓 **Education:** **BCA (2nd Year)** at Creative Techno College, Anugola, Odisha.
 - 🤖 **Modern Workflow:** Leverage **AI-assisted development** to iterate fast from concept to working software, then lock in quality with automated tests and CI pipelines.
 - 📚 **Core Focus:** Strengthening Data Structures, C++, Python, Flutter mobile development, and clean modular code organization.
 - 🤝 **Open To:** Collaborating on practical software projects, learning from engineering teams, and building useful day-to-day tools.
